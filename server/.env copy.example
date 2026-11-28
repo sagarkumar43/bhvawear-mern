@@ -1,0 +1,21 @@
+# ---- Server ----
+PORT=5000
+NODE_ENV=development
+
+# MongoDB connection string (local or MongoDB Atlas)
+MONGODB_URI=mongodb://127.0.0.1:27017/sutraweave
+
+# Long random string used to sign admin login tokens — CHANGE THIS
+JWT_SECRET=change-this-to-a-long-random-string
+JWT_EXPIRES_IN=7d
+
+# First admin account (created automatically if no admin exists)
+ADMIN_EMAIL=admin@sutraweave.com
+ADMIN_PASSWORD=Admin@12345
+ADMIN_NAME=Site Admin
+
+# Allowed front-end origin(s) for CORS, comma separated
+CLIENT_URL=http://localhost:5173
+
+# Max upload size per image in MB
+MAX_UPLOAD_MB=5

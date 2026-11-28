@@ -1,0 +1,17 @@
+{
+  "name": "sutraweave-mern",
+  "private": true,
+  "version": "3.0.0",
+  "description": "BHVA textiles — React + Node/Express + MongoDB + Multer",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "seed:reset": "npm run seed --prefix server -- --force",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
