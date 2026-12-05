@@ -19,3 +19,13 @@ CLIENT_URL=http://localhost:5173
 
 # Max upload size per image in MB
 MAX_UPLOAD_MB=5
+
+# ---- Gmail SMTP (admin notification mail) ----
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=vanstradingco129@gmail.com
+SMTP_PASS=exqtmyodtukuiucd        # Gmail App Password (16 chars)
+MAIL_FROM="BHVA " <vanstradingco129@gmail.com>
+MAIL_TO=sagarkumar12345648@gmail.com     # kai emails: a@x.com,b@y.com
+# MAIL_TYPES=quote,callback,enquiry,contact   # newsletter ki mail chahiye to ,newsletter add karo

@@ -1,5 +1,6 @@
 import { Router } from 'express';
 import rateLimit from 'express-rate-limit';
+import { sendSubmissionMail } from '../utils/mailer.js';
 import Category from '../models/Category.js';
 import Collection from '../models/Collection.js';
 import Product from '../models/Product.js';
@@ -101,6 +102,7 @@ router.post('/submissions', submitLimiter, ah(async (req, res) => {
       doc = await Submission.create({ ...data, type, ref: makeRef(PREFIX[type]), ip: req.ip, userAgent: String(req.headers['user-agent'] || '').slice(0, 300) });
     } catch (e) { if (e?.code !== 11000 || i === 2) throw e; }
   }
+  await sendSubmissionMail(doc);
   res.status(201).json({ ok: true, ref: doc.ref, productName: doc.productName });
 }));
 
